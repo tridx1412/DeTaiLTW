@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Võ Minh Trí | Portfolio</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Inter", sans-serif;
+      }
+
+      body {
+        background: radial-gradient(circle at top right, #0a1c3a, #050b1f 60%);
+        color: #fff;
+      }
+
+      .container {
+        width: 90%;
+        max-width: 1200px;
+        margin: auto;
+      }
+
+      /* NAVBAR */
+      nav {
+        margin-top: 40px;
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(12px);
+        border-radius: 60px;
+        padding: 18px 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .logo {
+        font-weight: 700;
+        font-size: 22px;
+        color: #4fd1ff;
+      }
+
+      nav ul {
+        display: flex;
+        list-style: none;
+        gap: 40px;
+      }
+
+      nav ul li a {
+        text-decoration: none;
+        color: #cbd5e1;
+        font-weight: 500;
+        transition: 0.3s;
+      }
+
+      nav ul li a:hover {
+        color: #4fd1ff;
+      }
+
+      .cta-btn {
+        background: linear-gradient(90deg, #38bdf8, #6366f1);
+        padding: 12px 28px;
+        border-radius: 40px;
+        font-weight: 600;
+        text-decoration: none;
+        color: #fff;
+        transition: 0.3s;
+        display: inline-block;
+      }
+
+      .cta-btn:hover {
+        transform: translateY(-3px);
+      }
+
+      /* HERO */
+      .hero {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-top: 170px;
+        gap: 70px;
+      }
+
+      .hero-text {
+        flex: 1;
+      }
+
+      .hero-text small {
+        color: #4fd1ff;
+        letter-spacing: 3px;
+        font-size: 14px;
+      }
+
+      .hero-text h1 {
+        font-size: 64px;
+        margin: 25px 0;
+        line-height: 1.15;
+        font-weight: 800;
+      }
+
+      .hero-text h1 span {
+        background: linear-gradient(90deg, #38bdf8, #6366f1);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      .hero-text p {
+        color: #94a3b8;
+        margin-bottom: 50px;
+        font-size: 18px;
+        max-width: 520px;
+        line-height: 1.6;
+      }
+
+      .stats {
+        display: flex;
+        gap: 80px;
+      }
+
+      .stat h2 {
+        font-size: 42px;
+      }
+
+      .stat span {
+        color: #94a3b8;
+        font-size: 15px;
+      }
+
+      .hero-img {
+        flex: 1;
+      }
+
+      .hero-img img {
+        width: 100%;
+        border-radius: 25px;
+        box-shadow: 0 0 60px rgba(79, 209, 255, 0.25);
+        transition: 0.4s;
+      }
+
+      .hero-img img:hover {
+        transform: scale(1.03);
+      }
+
+      /* SECTION */
+      .section {
+        margin-top: 140px;
+      }
+
+      .section h2 {
+        font-size: 42px;
+        margin-bottom: 60px;
+        text-align: center;
+      }
+
+      /* SKILLS */
+      .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 30px;
+      }
+
+      .skill-card {
+        background: rgba(255, 255, 255, 0.05);
+        padding: 30px;
+        border-radius: 20px;
+        transition: 0.3s;
+      }
+
+      .skill-card:hover {
+        transform: translateY(-8px);
+        background: rgba(255, 255, 255, 0.08);
+      }
+
+      .skill-card h3 {
+        margin-bottom: 15px;
+        color: #4fd1ff;
+      }
+
+      .skill-card ul {
+        list-style: none;
+        color: #94a3b8;
+        line-height: 1.8;
+      }
+
+      /* PROJECTS */
+      .projects {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 35px;
+      }
+
+      .card {
+        background: rgba(255, 255, 255, 0.05);
+        padding: 35px;
+        border-radius: 25px;
+        transition: 0.3s;
+      }
+
+      .card:hover {
+        transform: translateY(-12px);
+        background: rgba(255, 255, 255, 0.08);
+      }
+
+      .card p {
+        color: #94a3b8;
+        line-height: 1.6;
+      }
+
+      /* CONTACT */
+      .contact {
+        text-align: center;
+        margin-top: 160px;
+        padding-bottom: 120px;
+      }
+
+      .contact p {
+        color: #94a3b8;
+        margin-top: 20px;
+        font-size: 18px;
+      }
+
+      @media (max-width: 900px) {
+        .hero {
+          flex-direction: column;
+          text-align: center;
+          margin-top: 120px;
+        }
+
+        .hero-text h1 {
+          font-size: 44px;
+        }
+
+        .stats {
+          justify-content: center;
+          gap: 50px;
+        }
+
+        .hero-img {
+          margin-top: 40px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- NAVBAR -->
+      <nav>
+        <div class="logo">Võ Minh Trí</div>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#skills">Kỹ năng</a></li>
+          <li><a href="#projects">Dự án</a></li>
+          <li><a href="#contact">Liên hệ</a></li>
+        </ul>
+        <a href="#contact" class="cta-btn">Liên Hệ Ngay</a>
+      </nav>
+
+      <!-- HERO -->
+      <section class="hero">
+        <div class="hero-text">
+          <small>PERSONAL PORTFOLIO</small>
+          <h1>Lập Trình Viên <br /><span>Front-End Developer</span></h1>
+          <p>
+            Tôi chuyên phát triển website hiện đại, tối ưu hiệu suất và trải
+            nghiệm người dùng.
+          </p>
+
+          <div class="stats">
+            <div class="stat">
+              <h2>2+</h2>
+              <span>Năm học tập</span>
+            </div>
+            <div class="stat">
+              <h2>10+</h2>
+              <span>Dự án</span>
+            </div>
+            <div class="stat">
+              <h2>100%</h2>
+              <span>Cam kết</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-img">
+          <img
+            src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1600&auto=format&fit=crop"
+          />
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section class="section" id="skills">
+        <h2>Kỹ Năng Chuyên Môn</h2>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>Front-End Development</h3>
+            <ul>
+              <li>HTML5 (Semantic, Accessibility)</li>
+              <li>CSS3 (Flexbox, Grid, Animation)</li>
+              <li>Responsive Design</li>
+              <li>JavaScript (ES6+)</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3>UI / UX Design</h3>
+            <ul>
+              <li>Thiết kế bố cục website</li>
+              <li>Phối màu & Typography</li>
+              <li>Thiết kế giao diện người dùng</li>
+              <li>Wireframe & Prototype (Figma)</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3>Công Cụ & Công Nghệ</h3>
+            <ul>
+              <li>Git & GitHub</li>
+              <li>VS Code</li>
+              <li>Chrome DevTools</li>
+              <li>Triển khai Hosting cơ bản</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section class="section" id="projects">
+        <h2>Dự Án Nổi Bật</h2>
+        <div class="projects">
+          <div class="card">
+            <h3>Website Bán Hàng</h3>
+            <p>Thiết kế website thương mại điện tử responsive.</p>
+          </div>
+          <div class="card">
+            <h3>Landing Page Doanh Nghiệp</h3>
+            <p>Tối ưu UI/UX và chuyển đổi.</p>
+          </div>
+          <div class="card">
+            <h3>Game JavaScript</h3>
+            <p>Mini game sử dụng DOM & xử lý sự kiện.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="contact" id="contact">
+        <h2>Liên Hệ Với Tôi</h2>
+        <p>Email: tridx1412@gmail.com</p>
+        <a href="mailto:tridx1412@gmail.com" class="cta-btn">Gửi Email</a>
+      </section>
+    </div>
+  </body>
+</html>
